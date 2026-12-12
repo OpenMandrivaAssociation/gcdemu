@@ -10,6 +10,7 @@ BuildRequires:	pkgconfig(gconf-2.0)
 BuildRequires:	cmake
 BuildRequires:	intltool
 BuildRequires:	python
+BuildRequires:	make
 # for cdemu daemon interface v3
 Requires:	cdemu-daemon
 Requires:	python3dist(pygobject)
