@@ -1,10 +1,10 @@
 Summary:	GTK+ based GUI for controlling CDEmu daemon
 Name:		gcdemu
 Version:	3.3.1
-Release:	1
+Release:	2
 Group:		Emulators
 License:	GPLv2+
-Url:		https://cdemu.sourceforge.io/
+Url:		https://github.com/cdemu/cdemu
 Source0:	http://downloads.sourceforge.net/cdemu/%{name}-%{version}.tar.xz
 BuildRequires:	pkgconfig(gconf-2.0)
 BuildRequires:	cmake
